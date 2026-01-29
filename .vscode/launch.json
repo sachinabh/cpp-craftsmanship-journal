@@ -1,0 +1,192 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug ColorfulNumber (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/ColorfulNumber/ColorfulNumber.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/ColorfulNumber",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build ColorfulNumber (gcc)"
+    },
+    {
+      "name": "Debug MinimumSwaps (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/MinimumSwaps/MinimumSwaps.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/MinimumSwaps",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build MinimumSwaps (gcc)"
+    },
+    {
+      "name": "Debug Sorting (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/Sorting/Sorting.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/Sorting",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build Sorting (gcc)"
+    },
+    {
+      "name": "Debug TowerOfHanoi (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/TowerOfHanoi/TowerOfHanoi.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/TowerOfHanoi",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build TowerOfHanoi (gcc)"
+    },
+    {
+      "name": "Debug WaysToDecode (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/WaysToDecode/WaysToDecode/WaysToDecode.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/WaysToDecode/WaysToDecode",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build WaysToDecode (gcc)"
+    },
+    {
+      "name": "Debug RemoveElementsLeetCode (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/RemoveElements/RemoveElementsLeetCode.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/RemoveElements",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build RemoveElementsLeetCode (gcc)"
+    },
+    {
+      "name": "Debug ArrayAlgorithms (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/ArrayAlgorithms/ArrayAlgorithms.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/ArrayAlgorithms",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build ArrayAlgorithms (gcc)"
+    },
+    {
+      "name": "Debug NumberSystems (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/dsa/NumberSystems/NumberSystems.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/dsa/NumberSystems",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build NumberSystems (gcc)"
+    },
+    {
+      "name": "Debug Builder (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/patterns/Builder/Builder.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/patterns/Builder",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build Builder (gcc)"
+    },
+    {
+      "name": "Debug Factory (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/patterns/Factory/Factory.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/patterns/Factory",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build Factory (gcc)"
+    },
+    {
+      "name": "Debug FactoryDesignPattern (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/patterns/FactoryDesignPattern/FactoryDesignPattern.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/patterns/FactoryDesignPattern",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build FactoryDesignPattern (gcc)"
+    },
+    {
+      "name": "Debug Logger (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/patterns/Logger/Logger.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/patterns/Logger",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build Logger (gcc)"
+    },
+    {
+      "name": "Debug NewString (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/advanced_cpp/NewString/NewString.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/advanced_cpp/NewString",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build NewString (gcc)"
+    },
+    {
+      "name": "Debug StringClass (gcc)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/repos/advanced_cpp/StringClass/StringClass/StringClass.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/repos/advanced_cpp/StringClass/StringClass",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "externalConsole": false,
+      "preLaunchTask": "Build StringClass (gcc)"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "d:/Projects/C++",
+      "program": "d:/Projects/C++/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

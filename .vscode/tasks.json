@@ -1,0 +1,210 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build ColorfulNumber (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/ColorfulNumber/ColorfulNumber.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/ColorfulNumber/ColorfulNumber.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build MinimumSwaps (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/MinimumSwaps/MinimumSwaps.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/MinimumSwaps/MinimumSwaps.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build Sorting (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/Sorting/Sorting.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/Sorting/Sorting.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build TowerOfHanoi (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/TowerOfHanoi/TowerOfHanoi.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/TowerOfHanoi/TowerOfHanoi.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build WaysToDecode (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/WaysToDecode/WaysToDecode/WaysToDecode.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/WaysToDecode/WaysToDecode/WaysToDecode.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build RemoveElementsLeetCode (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/RemoveElements/RemoveElementsLeetCode.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/RemoveElements/RemoveElementsLeetCode.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build ArrayAlgorithms (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/ArrayAlgorithms/Source.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/ArrayAlgorithms/ArrayAlgorithms.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build NumberSystems (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/dsa/NumberSystems/Source.cpp",
+        "${workspaceFolder}/repos/dsa/NumberSystems/Combinatorics.cpp",
+        "${workspaceFolder}/repos/dsa/NumberSystems/Conversions.cpp",
+        "${workspaceFolder}/repos/dsa/NumberSystems/BinaryAddition.cpp",
+        "-o",
+        "${workspaceFolder}/repos/dsa/NumberSystems/NumberSystems.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build Builder (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/patterns/Builder/builder.cpp",
+        "-o",
+        "${workspaceFolder}/repos/patterns/Builder/Builder.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build Factory (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/patterns/Factory/Bike.cpp",
+        "${workspaceFolder}/repos/patterns/Factory/Car.cpp",
+        "${workspaceFolder}/repos/patterns/Factory/Vehicle.cpp",
+        "${workspaceFolder}/repos/patterns/Factory/Factory.cpp",
+        "${workspaceFolder}/repos/patterns/Factory/Main.cpp",
+        "-o",
+        "${workspaceFolder}/repos/patterns/Factory/Factory.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build FactoryDesignPattern (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/patterns/FactoryDesignPattern/Factory.cpp",
+        "${workspaceFolder}/repos/patterns/FactoryDesignPattern/Client.cpp",
+        "-o",
+        "${workspaceFolder}/repos/patterns/FactoryDesignPattern/FactoryDesignPattern.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build Logger (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/patterns/Logger/Main.cpp",
+        "${workspaceFolder}/repos/patterns/Logger/Logger.cpp",
+        "-o",
+        "${workspaceFolder}/repos/patterns/Logger/Logger.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build NewString (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/advanced_cpp/NewString/NewString.cpp",
+        "-o",
+        "${workspaceFolder}/repos/advanced_cpp/NewString/NewString.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Build StringClass (gcc)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+        "${workspaceFolder}/repos/advanced_cpp/StringClass/StringClass/StringClass.cpp",
+        "-o",
+        "${workspaceFolder}/repos/advanced_cpp/StringClass/StringClass/StringClass.exe"
+      ],
+      "group": "build",
+      "problemMatcher": "$gcc"
+    }
+  ]
+}
